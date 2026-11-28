@@ -1,0 +1,35 @@
+# NexusAlpha Spatio-Temporal GNN (A3TGCN + ListMLE) Default Configuration
+seed: 42
+
+data:
+  num_equities: 60
+  num_days: 756                   # 3 years of daily cross-sectional snapshots
+  max_na_days: 5                  # REQ-DATA-002: 5-day strict forward-fill limit
+  enable_gdelt_edges: true
+  enable_supply_chain_edges: true
+  enable_analyst_edges: true
+  enable_sector_edges: true
+
+labeling:
+  max_horizon: 10                 # REQ-VAL-003: 10-day vertical holding period barrier
+  pt_sl: [2.0, 1.0]               # +2 sigma profit-taking, -1 sigma stop-loss
+
+model:
+  model_type: "A3TGCN"
+  node_feature_dim: 6
+  hidden_dim: 32
+  num_edge_channels: 4            # [SupplyChain, SharedAnalysts, GDELTCoMentions, SectorClique]
+  temporal_window: 10
+  use_listmle_loss: true          # REQ-ML-002: ListMLE pairwise ranking loss
+  max_vram_limit_gb: 10           # REQ-ML-001: < 10GB VRAM NeighborLoader budget
+  batch_size: 32
+  epochs: 25
+  learning_rate: 0.005
+
+validation:
+  cpcv_groups: 6
+  cpcv_test_groups: 2             # 15 combinatorial purged splits
+  purge_window: 5                 # REQ-VAL-001: 5-day label lookback purge window
+  embargo_window: 5               # REQ-VAL-001: 5-day post-test embargo window
+  transaction_cost_bps: 5.0       # 5 bps linear execution cost + 1-day execution delay
+  num_trials: 50                  # Independent hyperparameter trials for DSR

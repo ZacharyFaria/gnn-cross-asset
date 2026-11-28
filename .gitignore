@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# PyTest & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Local data cache & generated artifacts
+data/
+artifacts/
+outputs/
+checkpoints/
+*.pt
+*.pth
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Internal specifications & research generation notes
+docs/internal-specs/
