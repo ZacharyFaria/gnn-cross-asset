@@ -17,7 +17,7 @@ An institutional-grade PyTorch framework for harvesting **Cross-Asset Momentum S
 
 | 🎬 Cinematic Video Overview | 📑 Executive Slide Deck (PDF) | 🖼️ High-Res Infographic |
 | :---: | :---: | :---: |
-| [**Watch `crossgnn-overview.mp4` on Google Drive**](https://drive.google.com/drive/folders/1KdWPzqg_JlyRCTTC2L-IwyR8e1p5Tpig?usp=sharing) | [**View `crossgnn-walkthrough.pdf`**](docs/crossgnn-walkthrough.pdf) | [**Open `crossgnn-infographic.png`**](docs/crossgnn-infographic.png) |
+| [**Watch `crossgnn-overview.mp4` on Google Drive**](https://drive.google.com/file/d/1y47JAseJGXr9GLxXlQ9E3U6mVNEhIbQt/view?usp=sharing) | [**View `crossgnn-walkthrough.pdf`**](docs/crossgnn-walkthrough.pdf) | [**Open `crossgnn-infographic.png`**](docs/crossgnn-infographic.png) |
 
 </div>
 
