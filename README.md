@@ -7,6 +7,20 @@
 
 An institutional-grade PyTorch framework for harvesting **Cross-Asset Momentum Spillovers** and **Delayed Information Diffusion** across interconnected equities. Constructs **Point-in-Time Multiplex Equity Graphs** from SEC EDGAR 10-K customer-supplier disclosures, shared sell-side analyst coverage, GDELT news co-mentions, and industry cliques; trains an **Attention Temporal Graph Convolutional Network (`SpatioTemporalA3TGCN`)** under a `< 10 GB` VRAM `NeighborLoader` mini-batching budget with **Plackett-Luce / Pairwise `ListMLE` Ranking Loss**; and validates market-neutral decile long-short strategies under **Combinatorial Purged Cross-Validation (`CPCV`)**, **Triple-Barrier Labeling**, and the **Deflated Sharpe Ratio (`DSR`)**.
 
+<p align="center">
+  <a href="docs/crossgnn-infographic.png">
+    <img src="docs/crossgnn-infographic.png" alt="NexusAlpha Spatio-Temporal GNN Architecture & Performance Infographic" width="100%" />
+  </a>
+</p>
+
+<div align="center">
+
+| 🎬 Cinematic Video Overview | 📑 Executive Slide Deck (PDF) | 🖼️ High-Res Infographic |
+| :---: | :---: | :---: |
+| [**Watch `crossgnn-overview.mp4` on Google Drive**](https://drive.google.com/drive/folders/1KdWPzqg_JlyRCTTC2L-IwyR8e1p5Tpig?usp=sharing) | [**View `crossgnn-walkthrough.pdf`**](docs/crossgnn-walkthrough.pdf) | [**Open `crossgnn-infographic.png`**](docs/crossgnn-infographic.png) |
+
+</div>
+
 ---
 
 ## System Architecture
@@ -94,6 +108,8 @@ pytest -v
 │   └── ablation.yaml                      # 5-model Graph & Ranking-Loss ablation configuration
 ├── docs/
 │   ├── README.md                          # Documentation hub index
+│   ├── crossgnn-infographic.png           # High-resolution architecture & performance infographic
+│   ├── crossgnn-walkthrough.pdf           # Executive slide deck presentation (PDF)
 │   ├── research-paper.md                  # Academic whitepaper & empirical tables
 │   ├── technical-blog-post.md             # 5-part practitioner case study
 │   ├── architecture.md                    # System architecture & invariant contracts

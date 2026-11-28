@@ -4,6 +4,22 @@ Welcome to the public documentation suite for **`08-gnn-cross-asset` (`crossgnn`
 
 ---
 
+## Executive Multimedia & Visual Presentations
+
+<p align="center">
+  <a href="crossgnn-infographic.png">
+    <img src="crossgnn-infographic.png" alt="NexusAlpha Spatio-Temporal GNN Infographic" width="100%" />
+  </a>
+</p>
+
+| Asset | Format | Description |
+| :--- | :---: | :--- |
+| **[Architecture & Benchmarks Infographic](./crossgnn-infographic.png)** | `PNG` | Single-pane visual summary of the Point-in-Time Multiplex Graph constructor, Sub-10GB `NeighborLoader`, `A3TGCN` + `ListMLE` ranking loss, and 5-way Graph Ablation tear sheet. |
+| **[Cinematic Project Overview (`crossgnn-overview.mp4`)](https://drive.google.com/drive/folders/1KdWPzqg_JlyRCTTC2L-IwyR8e1p5Tpig?usp=sharing)** | `MP4 (Google Drive)` | Narrated end-to-end video walkthrough of cross-asset momentum spillovers, SEC filing timestamp causality, and purged CPCV/DSR validation. |
+| **[Executive Slide Presentation (`crossgnn-walkthrough.pdf`)](./crossgnn-walkthrough.pdf)** | `PDF` | Complete slide deck detailing mathematical derivations, multiplex tensor normalization, Triple-Barrier path labeling, and Fama-French 5-factor attribution. |
+
+---
+
 ## Documentation Suite
 
 | Document | Description |
