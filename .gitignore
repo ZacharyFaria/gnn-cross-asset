@@ -22,10 +22,10 @@ htmlcov/
 .ipynb_checkpoints
 
 # Local data cache & generated artifacts
-data/
-artifacts/
-outputs/
-checkpoints/
+/data/
+/artifacts/
+/outputs/
+/checkpoints/
 *.pt
 *.pth
 
